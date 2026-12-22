@@ -1,0 +1,8 @@
+{
+  "name": "rose-room-venice-pilot",
+  "deploy": {
+    "install": "node --version",
+    "build": "node scripts/build-aws-pilot.mjs",
+    "output_directory": "aws-pilot-dist"
+  }
+}
