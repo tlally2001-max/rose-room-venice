@@ -142,7 +142,13 @@ document.querySelector('[data-inquiry-form]')?.addEventListener('submit', event 
     '',
     data.get('details') || ''
   ].join('\n');
-  window.location.href = `mailto:events@roseroom.space?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const status = event.currentTarget.querySelector('#pilot-contact-note');
+  const preview = event.currentTarget.querySelector('[data-pilot-preview]');
+  status.textContent = 'Test successful. Your inquiry was previewed locally; no email was sent.';
+  preview.textContent = subject + '\n\n' + body;
+  preview.hidden = false;
 });
+
+document.querySelector('[data-inquiry-form] button[type=submit]').disabled = false;
 
 document.querySelector('[data-year]').textContent = new Date().getFullYear();

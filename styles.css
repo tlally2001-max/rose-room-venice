@@ -271,3 +271,5 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(3.2rem, 6vw, 7rem); 
   .hero-media { transform: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.pilot-preview { white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px; border: 1px solid currentColor; font-family: inherit; font-size: .9rem; }
